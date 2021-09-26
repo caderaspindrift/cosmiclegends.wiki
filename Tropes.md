@@ -7,7 +7,9 @@ Many of the hero classes are straight-up Tropes:
   [The Thing](http://mediawiki.feverous.co.uk/index.php/Thing_(comics))
 * The Fantastic Four are an [Inventor](http://mediawiki.feverous.co.uk/index.php/Mister_Fantastic),
   the [Archetypal Dynamo](https://tvtropes.org/pmwiki/pmwiki.php/Characters/FantasticFourTheFantasticFour) -- whose
-  f
+  "nova flare" power inspired the *Nova Power Word* concept, and whose "Flame On!" catchphrase is closely related to
+  the way we use Power Words in this game; same with "it's clobberin' time!" catchphrase
+  [by Ben Grimm](https://tvtropes.org/pmwiki/pmwiki.php/ComicBook/TheThing).
 * The Totem class is heavily based on [JMS's Spider-Man](https://tvtropes.org/pmwiki/pmwiki.php/ComicBook/JMSSpiderMan)
 * The term "Nova Words" was inspired by [the Human Torch's](https://tvtropes.org/pmwiki/pmwiki.php/Characters/FantasticFourTheFantasticFour) 
   nova flare power.
@@ -21,5 +23,7 @@ Many of the hero classes are straight-up Tropes:
   - [Arc Words](https://tvtropes.org/pmwiki/pmwiki.php/Main/ArcWords)
   - Nearly any hero's [Catchphrase](https://tvtropes.org/pmwiki/pmwiki.php/Main/Catchphrase) can be made into their Nova Power Phrase
     in *COSMIC LEGENDS* -- and it just kind of works out.
-* The "countdown" system at the start of each Crisis is blatantly a reference to [This comic](https://tvtropes.org/pmwiki/pmwiki.php/ComicBook/CountdownToFinalCrisis)
-
+* The "countdown" system at the start of each Crisis is blatantly a reference to [This comic] 
+  (https://tvtropes.org/pmwiki/pmwiki.php/ComicBook/CountdownToFinalCrisis)
+* The "Poker Night crisis" is directly inspired by
+  [the Thing's poker games](https://tvtropes.org/pmwiki/pmwiki.php/ComicBook/TheThing) in Marvel Comics.
